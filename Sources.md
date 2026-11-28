@@ -1,0 +1,24 @@
+# Sources
+
+Every source implements the `Source` protocol (`src/homeserver/sources/base.py`): a `name`, an `interval_minutes`, a `max_age_minutes` (data older than this counts as **stale**) and an async `fetch()` that returns `Record`s. The runner stores a fetch atomically and tracks last success, last error and last attempt per source (`GET /sources`, MCP `source_status`).
+
+| Source | What | Needs | Interval | Page |
+|---|---|---|---|---|
+| `weather` | Current weather at home. | always on | every 15 min | [Weather](Source-Weather) |
+| `electricity` | Hourly spot prices for the Danish price area, today and tomorrow. | always on | every 60 min | [Electricity prices](Source-Electricity) |
+| `fuel` | The petrol price at one OK station. | always on | every 6 h | [Fuel (OK petrol price)](Source-Fuel) |
+| `todoist` | Active tasks. | needs a token | every 15 min | [Todoist](Source-Todoist) |
+| `gcal` | Upcoming events (next 14 days) from the primary calendar. | needs OAuth consent | every 15 min | [Google Calendar](Source-Google-Calendar) |
+| `library` | Current loans (with due dates and renewability) and reservations. | needs card + PIN | every 6 h | [Library (Aalborg Bibliotekerne)](Source-Library) |
+| `storygraph` | Your book lists: one record per listed book with status and rating. | needs session cookie | every 6 h | [The StoryGraph (books)](Source-StoryGraph) |
+| `letterboxd` | Films you have logged and rated. | needs a username | every 6 h | [Letterboxd (films)](Source-Letterboxd) |
+| `instapaper` | Saved articles: one `bookmark` record per bookmark. | needs an access token | every 2 h | [Instapaper (reading list)](Source-Instapaper) |
+| `ynab` | Budget aggregates only: no payees, memos or individual transactions. | needs token + budget id | every 30 min | [YNAB (budget)](Source-YNAB) |
+| `garmin` | Activities and daily summaries (including sleep), backfilled gradually, then incremental. | needs login + token file | every 2 h | [Garmin (activities and sleep)](Source-Garmin) |
+| `github` | Counts of issue/PR activity on the HomeServer repo, one record per run so counts build a history. | needs a token | every 30 min | [GitHub (dev activity)](Source-GitHub) |
+| `commute` | Drive time between home and work, with the delay compared to no traffic. | needs key + addresses | see page | [Commute (TomTom traffic)](Source-Commute) |
+| `claude_usage` | Hourly token usage per model and project, read from Claude Code session transcripts. | needs a transcript directory | every 10 min | [Claude Code usage](Source-Claude-usage) |
+| `network` | Devices connected to the router, presence changes and a device-count history. | needs router login | every 5 min | [Home network (router)](Source-Network) |
+| `server` | Host metrics: disk, memory, load, database size and age of the newest backup. | always on | every 5 min | [Server health](Source-Server-health) |
+| `checkin` | Your own daily answers. | always on (manual input) | see page | [Daily check-in](Source-Check-in) |
+| `whats_on` | Events around Aalborg from many venues, merged and de-duplicated into one list. | on by default | see page | [What's on in Aalborg](Source-Whats-on) |

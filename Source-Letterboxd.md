@@ -1,0 +1,35 @@
+# Letterboxd (films)
+
+> Source `letterboxd` · needs a username
+
+Films you have logged and rated.
+
+## Where the data comes from
+Your public Letterboxd RSS feed (`https://letterboxd.com/{username}/rss/`).
+
+## Turning it on
+- `HOMESERVER_LETTERBOXD_USER`
+
+All settings are environment variables with the `HOMESERVER_` prefix (see `src/homeserver/core/config.py`).
+
+## Schedule
+every 6 h, stale after 24 h.
+
+## What is stored
+Records go to the generic `records` table, upserted by `(source, kind, external_id)`.
+
+| Kind | External id | Payload |
+|---|---|---|
+| `film_watch` | diary entry | `title`, `year`, `rating`, `rewatch`, `tmdb_id`, `link`, `review_text` |
+
+## How to read it
+- REST: `GET /films`
+- MCP tools: `list_films(days)`
+
+## Notes
+- A CSV importer (`import_csv.py`) can backfill older history beyond what the RSS feed shows.
+
+## Related
+[[Sources]] · [[Adding-a-source]]
+
+_Code: `src/homeserver/sources/letterboxd/`_
