@@ -23,6 +23,7 @@ Records go to the generic `records` table, upserted by `(source, kind, external_
 | `film_watch` | diary entry | `title`, `year`, `rating`, `rewatch`, `tmdb_id`, `link`, `review_text` |
 
 ## How to read it
+- Web app: the Films screen (badge "Films" on the Day screen, `#/s/letterboxd`): recent diary entries with stars, rewatch marker and Letterboxd link, films per month for the year, average rating, stale banner.
 - REST: `GET /films`
 - MCP tools: `list_films(days)`
 - Grafana: Hub data dashboard, panels "Letterboxd: films watched per month", "recent films", "average rating" and "source health" (review text is not exposed to Grafana).
