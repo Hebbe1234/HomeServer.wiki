@@ -25,6 +25,7 @@ Records go to the generic `records` table, upserted by `(source, kind, external_
 ## How to read it
 - REST: `GET /films`
 - MCP tools: `list_films(days)`
+- Grafana: Hub data dashboard, panels "Letterboxd: films watched per month", "recent films", "average rating" and "source health" (review text is not exposed to Grafana).
 
 ## Notes
 - A CSV importer (`import_csv.py`) can backfill older history beyond what the RSS feed shows.
