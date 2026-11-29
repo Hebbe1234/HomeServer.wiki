@@ -23,5 +23,6 @@
 - [[What's on in Aalborg|Source-Whats-on]]
 
 **How-to**
+- [[Calendar feed|Calendar-feed]]
 - [[Adding a source|Adding-a-source]]
 - [[Grafana and observability|Grafana-and-observability]]
