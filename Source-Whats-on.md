@@ -22,6 +22,11 @@ Records go to the generic `records` table, upserted by `(source, kind, external_
 |---|---|---|
 | `event` | dedupe key (hash of title, venue and start minute) | title, venue, start, end, url, price (lowest ticket, DKK), language, `three_d`, provider and a kind of `film`, `theatre`, `concert`, `exhibition`, `festival`, `market`, `sport` or `other` |
 
+### Drift sentinel
+Every adapter run also stores a stats row in `whats_on_run_stat` (event count, share of events with title, link and date, median days ahead; the latest 30 runs per adapter are kept). The count is compared with the adapter's median of its last 14 runs. After 5 runs of history, a count of 0 or below half the usual (for adapters that usually have at least 4 events), or under 80% valid events, adds text such as `Nordkraft: 0 events (usually 12)` to the source's partial error. It shows in source status and the Hub banner, and affected events stay in the list. It makes no extra requests.
+
+In Grafana (Hub data dashboard) the view `grafana_whats_on_run_stat` feeds the panels "What's on events per adapter per day" and "What's on: drift status" (latest run against the usual count per adapter, plus the current error text).
+
 ## How to read it
 - REST: `GET /whats-on`
 - MCP tools: `get_whats_on`
