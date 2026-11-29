@@ -20,5 +20,6 @@ Every source implements the `Source` protocol (`src/homeserver/sources/base.py`)
 | `claude_usage` | Hourly token usage per model and project, read from Claude Code session transcripts. | needs a transcript directory | every 10 min | [Claude Code usage](Source-Claude-usage) |
 | `network` | Devices connected to the router, presence changes and a device-count history. | needs router login | every 5 min | [Home network (router)](Source-Network) |
 | `server` | Host metrics: disk, memory, load, database size and age of the newest backup. | always on | every 5 min | [Server health](Source-Server-health) |
+| `runway` | Hourly snapshot of days left until the certificate, disk, backup, Google token, Garmin session and StoryGraph cookie run out. | always on | every 60 min | [Runway](Source-Runway) |
 | `checkin` | Your own daily answers. | always on (manual input) | see page | [Daily check-in](Source-Check-in) |
 | `whats_on` | Events around Aalborg from many venues, merged and de-duplicated into one list. | on by default | see page | [What's on in Aalborg](Source-Whats-on) |

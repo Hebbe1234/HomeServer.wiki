@@ -26,6 +26,7 @@ Records go to the generic `records` table, upserted by `(source, kind, external_
 ## How to read it
 - REST: `GET /server/health`
 - MCP tools: `get_server_health_status`
+- Runway (days until things expire) is embedded as `runway`: see [[Source-Runway]]
 
 ## Related
 [[Sources]] · [[Adding-a-source]]
