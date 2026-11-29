@@ -23,8 +23,14 @@ Records go to the generic `records` table, upserted by `(source, kind, external_
 | `current` | observation time | `temperature_c`, `wind_kmh`, `weather_code` |
 
 ## How to read it
-- REST: `GET /weather/current`
-- MCP tools: `get_weather`
+- REST: `GET /weather/current`, `GET /weather/skill` (forecast report card)
+- MCP tools: `get_weather`, `get_forecast_skill`
+- Web: the Weather page (`#/s/weather`, badge on the Day screen) shows the forecast report card.
+- Grafana: Hub data panel "Forecast report card: temperature error per model (C)" (daily mean absolute error of each model's first 24 forecast hours against ERA5 measurements; the `weather_forecast` source is on the `grafana_records` whitelist).
+- Weekly review: a `forecast_line` such as "Forecast report card (25 verified days): rain: DMI best on 18 of 25 days; ...".
+
+## Forecast report card
+The `weather_forecast` source stores a daily snapshot per model (best match, DMI, ECMWF) and the measured hours (ERA5, a few days late). Each snapshot day is scored on its first 24 hours: mean absolute error for temperature and wind, and rain yes/no at 2 mm per day. Models are compared only on days all of them have a verdict. Nothing is shown (page, weekly review line) until 21 verified days exist. The Day screen weather source is not switched automatically.
 
 ## Notes
 - Feeds the Day screen and the daily brief.
