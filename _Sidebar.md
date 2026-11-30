@@ -19,6 +19,7 @@
 - [[Home network (router)|Source-Network]]
 - [[Server health|Source-Server-health]]
 - [[Runway|Source-Runway]]
+- [[Space weather|Source-Space-weather]]
 - [[Daily check-in|Source-Check-in]]
 - [[What's on in Aalborg|Source-Whats-on]]
 
