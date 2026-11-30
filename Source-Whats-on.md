@@ -39,6 +39,11 @@ In Grafana (Hub data dashboard) the view `grafana_whats_on_run_stat` feeds the p
 
 - Not used: KultuNaut (its terms forbid scraping; a data agreement would need the owner to ask).
 
+## Side quests (built on this source)
+Every Sunday and Thursday period the hub proposes one event from this list that fits a free evening (18-22) or weekend afternoon (12-18) over the next 7 days, plus one alternative (`GET /quest`, MCP `get_quest`). Accept, swap (once per period) or mark it went; an accepted quest is stamped when a calendar event with the same title has started. No environment settings: period days and indoor kinds (film, exhibition, concert, theatre) are constants in `quest.py`.
+- Daily brief: `Side quest: Wed 19:30 Kunsten late opening` appears on a Sunday or Thursday while a proposal is open (never creates one).
+- Weekly review: `quest_line`, e.g. `Quests done this month: 3 (last stamp: Dune, 19 Nov)`; omitted when no quest was done or proposed that month.
+
 ## Related
 [[Sources]] · [[Adding-a-source]]
 
