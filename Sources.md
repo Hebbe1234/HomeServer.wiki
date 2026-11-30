@@ -22,5 +22,6 @@ Every source implements the `Source` protocol (`src/homeserver/sources/base.py`)
 | `server` | Host metrics: disk, memory, load, database size and age of the newest backup. | always on | every 5 min | [Server health](Source-Server-health) |
 | `runway` | Hourly snapshot of days left until the certificate, disk, backup, Google token, Garmin session and StoryGraph cookie run out. | always on | every 60 min | [Runway](Source-Runway) |
 | `space_weather` | NOAA planetary Kp index with its 3-day forecast, per 3-hour slot. | always on | every 3 h | [Space weather (NOAA Kp index)](Source-Space-weather) |
+| `spoken_brief` | Nightly spoken version of the daily brief (Piper), served as a private podcast feed. | on by default | daily 06:30 | [Spoken brief (podcast feed)](Source-Spoken-brief) |
 | `checkin` | Your own daily answers. | always on (manual input) | see page | [Daily check-in](Source-Check-in) |
 | `whats_on` | Events around Aalborg from many venues, merged and de-duplicated into one list. | on by default | see page | [What's on in Aalborg](Source-Whats-on) |
