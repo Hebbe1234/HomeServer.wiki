@@ -12,6 +12,7 @@ Every source implements the `Source` protocol (`src/homeserver/sources/base.py`)
 | `library` | Current loans (with due dates and renewability) and reservations. | needs card + PIN | every 6 h | [Library (Aalborg Bibliotekerne)](Source-Library) |
 | `storygraph` | Your book lists: one record per listed book with status and rating. | needs session cookie | every 6 h | [The StoryGraph (books)](Source-StoryGraph) |
 | `letterboxd` | Films you have logged and rated. | needs a username | every 6 h | [Letterboxd (films)](Source-Letterboxd) |
+| `jellyfin` | Movies on your Jellyfin shelf and play state. | needs URL and API key | every 6 h | [Jellyfin (film shelf)](Source-Jellyfin) |
 | `instapaper` | Saved articles: one `bookmark` record per bookmark. | needs an access token | every 2 h | [Instapaper (reading list)](Source-Instapaper) |
 | `ynab` | Budget aggregates only: no payees, memos or individual transactions. | needs token + budget id | every 30 min | [YNAB (budget)](Source-YNAB) |
 | `garmin` | Activities and daily summaries (including sleep), backfilled gradually, then incremental. | needs login + token file | every 2 h | [Garmin (activities and sleep)](Source-Garmin) |

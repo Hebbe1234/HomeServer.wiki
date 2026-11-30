@@ -26,6 +26,7 @@ Records go to the generic `records` table, upserted by `(source, kind, external_
 - Web app: the Films screen (badge "Films" on the Day screen, `#/s/letterboxd`): recent diary entries with stars, rewatch marker and Letterboxd link, films per month for the year, average rating, stale banner.
 - REST: `GET /films`
 - MCP tools: `list_films(days)`
+- Film night: `GET /film-night` / `get_film_night` match the watchlist against cinema screenings and the Jellyfin shelf ([[Source-Jellyfin]])
 - Grafana: Hub data dashboard, panels "Letterboxd: films watched per month", "recent films", "average rating" and "source health" (review text is not exposed to Grafana).
 
 ## Notes

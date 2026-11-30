@@ -10,6 +10,7 @@
 - [[Library (Aalborg Bibliotekerne)|Source-Library]]
 - [[The StoryGraph (books)|Source-StoryGraph]]
 - [[Letterboxd (films)|Source-Letterboxd]]
+- [[Jellyfin (film shelf)|Source-Jellyfin]]
 - [[Instapaper (reading list)|Source-Instapaper]]
 - [[YNAB (budget)|Source-YNAB]]
 - [[Garmin (activities and sleep)|Source-Garmin]]
