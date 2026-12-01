@@ -26,3 +26,4 @@ Every source implements the `Source` protocol (`src/homeserver/sources/base.py`)
 | `spoken_brief` | Nightly spoken version of the daily brief (Piper), served as a private podcast feed. | on by default | daily 06:30 | [Spoken brief (podcast feed)](Source-Spoken-brief) |
 | `checkin` | Your own daily answers. | always on (manual input) | see page | [Daily check-in](Source-Check-in) |
 | `whats_on` | Events around Aalborg from many venues, merged and de-duplicated into one list. | on by default | see page | [What's on in Aalborg](Source-Whats-on) |
+| `ui_engagement` | Weekly ranking of how often each web card is seen and acted on (counts only). | always on | weekly | [UI engagement](Source-UI-engagement) |
