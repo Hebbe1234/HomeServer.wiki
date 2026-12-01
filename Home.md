@@ -6,6 +6,7 @@ HomeServer is a personal data hub on the home server: it collects data from the 
 - [[Sources]]: every data source, what it stores, how to turn it on, how to read it
 - [[Adding-a-source]]: the checklist for a new source (and for keeping this wiki current)
 - [[Grafana-and-observability]]: dashboards and the read-only database view
+- [[Data-completeness]]: which days each source collected data, permanent gaps and the backfill window
 
 ## In the repo
 `README.md`, `docs/` (spikes and research per source) and `docs/superpowers/` (design specs and plans).
