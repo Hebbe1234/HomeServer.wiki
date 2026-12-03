@@ -12,3 +12,4 @@ HomeServer is a personal data hub on the home server: it collects data from the 
 `README.md`, `docs/` (spikes and research per source) and `docs/superpowers/` (design specs and plans).
 - [[Hubctl]]: the `hub` command line client
 - [[Tripwires]]: "let me know when ..." rules over source values
+- [[Drop-box]]: share links and notes to the hub from the phone
