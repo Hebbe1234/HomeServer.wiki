@@ -28,6 +28,7 @@
 
 **How-to**
 - [[Calendar feed|Calendar-feed]]
+- [[hubctl command line|Hubctl]]
 - [[Adding a source|Adding-a-source]]
 - [[Grafana and observability|Grafana-and-observability]]
 - [[Data completeness|Data-completeness]]
