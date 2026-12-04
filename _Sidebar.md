@@ -21,6 +21,7 @@
 - [[Server health|Source-Server-health]]
 - [[Runway|Source-Runway]]
 - [[Space weather|Source-Space-weather]]
+- [[Nature radar|Source-Nature]]
 - [[Spoken brief|Source-Spoken-brief]]
 - [[UI engagement|Source-UI-engagement]]
 - [[Daily check-in|Source-Check-in]]
