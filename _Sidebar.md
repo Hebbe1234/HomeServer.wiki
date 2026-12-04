@@ -34,6 +34,7 @@
 - [[Tripwires]]
 - [[Drop box|Drop-box]]
 - [[Errata]]
+- [[Reliability]]
 - [[Adding a source|Adding-a-source]]
 - [[Grafana and observability|Grafana-and-observability]]
 - [[Data completeness|Data-completeness]]
