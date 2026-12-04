@@ -35,6 +35,7 @@
 - [[Drop box|Drop-box]]
 - [[Errata]]
 - [[Reliability]]
+- [[Rut detector|Rut-detector]]
 - [[Adding a source|Adding-a-source]]
 - [[Grafana and observability|Grafana-and-observability]]
 - [[Data completeness|Data-completeness]]
