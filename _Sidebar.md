@@ -44,3 +44,4 @@
 - [[Grafana and observability|Grafana-and-observability]]
 - [[Data completeness|Data-completeness]]
 - [[Exposure ledger|Exposure-ledger]]
+- [[Wish log|Wish-log]]
