@@ -33,6 +33,7 @@
 - [[hubctl command line|Hubctl]]
 - [[Tripwires]]
 - [[Drop box|Drop-box]]
+- [[Errata]]
 - [[Adding a source|Adding-a-source]]
 - [[Grafana and observability|Grafana-and-observability]]
 - [[Data completeness|Data-completeness]]
