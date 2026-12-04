@@ -24,5 +24,5 @@ Once a day, stale after 48 h. Requests are paced a few per second at most.
 A TMDB blip keeps yesterday's state rather than clearing it.
 
 ## How to read it
-- Web app: a "Now streaming" line on the Films screen and in the Thursday film-night card (films that became available recently).
+- Readers (a "Now streaming" line on the Films screen and the Thursday film-night card) are still to come; the query `get_now_streaming` exists in the hub code.
 - Grafana: Hub data dashboard, panels "Streaming radar: films newly available per week" (by the week a film first appeared on your services) and "Streaming radar: watchlist match and last run" (watchlist size, available now, unmatched, last success and error).

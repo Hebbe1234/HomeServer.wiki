@@ -27,4 +27,6 @@ every 30 min, stale after 2 h.
 An unreachable service never fails the run: it gets an `unreachable` health record and the error shows in the source status.
 
 ## How to read it
-Stored only for now; the Grafana panel and readers follow in later issues of epic #846.
+- REST / MCP: `GET /arr` and `get_arr_shelf` (arrived items, queue and service health); film night can prefer what is on the shelf.
+- Web app: a "New on your shelf" line on the Day screen.
+- Grafana: Hub data dashboard, panels "Arr calendar: arrived items per week" (calendar items with a file, per release week and service) and "Arr calendar: service health" (latest state and open issue count per service, plus last success and error of the source).
