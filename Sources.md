@@ -14,6 +14,7 @@ Every source implements the `Source` protocol (`src/homeserver/sources/base.py`)
 | `letterboxd` | Films you have logged and rated. | needs a username | every 6 h | [Letterboxd (films)](Source-Letterboxd) |
 | `arr` | Sonarr and Radarr calendar, download queue and health. | needs URL and API key per service | every 30 min | [Arr calendar](Source-Arr) |
 | `jellyfin` | Movies on your Jellyfin shelf and play state. | needs URL and API key | every 6 h | [Jellyfin (film shelf)](Source-Jellyfin) |
+| `streaming` | Which Letterboxd watchlist films are on a Danish streaming service you pay for (TMDB/JustWatch). | needs TMDB key + your services | once a day | [Streaming radar](Source-Streaming) |
 | `instapaper` | Saved articles: one `bookmark` record per bookmark. | needs an access token | every 2 h | [Instapaper (reading list)](Source-Instapaper) |
 | `ynab` | Budget aggregates only: no payees, memos or individual transactions. | needs token + budget id | every 30 min | [YNAB (budget)](Source-YNAB) |
 | `garmin` | Activities and daily summaries (including sleep), backfilled gradually, then incremental. | needs login + token file | every 2 h | [Garmin (activities and sleep)](Source-Garmin) |
