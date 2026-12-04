@@ -10,6 +10,7 @@
 - [[Library (Aalborg Bibliotekerne)|Source-Library]]
 - [[The StoryGraph (books)|Source-StoryGraph]]
 - [[Letterboxd (films)|Source-Letterboxd]]
+- [[Arr calendar|Source-Arr]]
 - [[Jellyfin (film shelf)|Source-Jellyfin]]
 - [[Instapaper (reading list)|Source-Instapaper]]
 - [[YNAB (budget)|Source-YNAB]]
