@@ -38,6 +38,7 @@
 - [[Errata]]
 - [[Reliability]]
 - [[Rut detector|Rut-detector]]
+- [[Week margin|Week-margin]]
 - [[Adding a source|Adding-a-source]]
 - [[Grafana and observability|Grafana-and-observability]]
 - [[Data completeness|Data-completeness]]
