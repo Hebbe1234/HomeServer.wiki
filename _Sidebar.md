@@ -47,4 +47,5 @@
 - [[Wish log|Wish-log]]
 - [[Taste ledger|Taste-ledger]]
 - [[Normals]]
+- [[Sun patch|Sun-patch]]
 - [[Priorities mirror|Priorities-mirror]]
