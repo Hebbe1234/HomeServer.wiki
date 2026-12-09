@@ -24,6 +24,7 @@
 - [[Garmin (activities and sleep)|Source-Garmin]]
 - [[GitHub (dev activity)|Source-GitHub]]
 - [[Commute (TomTom traffic)|Source-Commute]]
+- [[Slow drive|Slow-drive]]
 - [[Claude Code usage|Source-Claude-usage]]
 - [[Home network (router)|Source-Network]]
 - [[Server health|Source-Server-health]]

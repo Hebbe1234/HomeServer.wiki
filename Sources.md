@@ -25,6 +25,7 @@ Every source implements the `Source` protocol (`src/homeserver/sources/base.py`)
 | `garmin` | Activities and daily summaries (including sleep), backfilled gradually, then incremental. | needs login + token file | every 2 h | [Garmin (activities and sleep)](Source-Garmin) |
 | `github` | Counts of issue/PR activity on the HomeServer repo, one record per run so counts build a history. | needs a token | every 30 min | [GitHub (dev activity)](Source-GitHub) |
 | `commute` | Drive time between home and work, with the delay compared to no traffic. | needs key + addresses | see page | [Commute (TomTom traffic)](Source-Commute) |
+| `commute` (derived) | Why a drive was slower than usual: event, weather, day kind or no known cause. | nightly job | nightly | [Slow drive](Slow-drive) |
 | `claude_usage` | Hourly token usage per model and project, read from Claude Code session transcripts. | needs a transcript directory | every 10 min | [Claude Code usage](Source-Claude-usage) |
 | `network` | Devices connected to the router, presence changes and a device-count history. | needs router login | every 5 min | [Home network (router)](Source-Network) |
 | `server` | Host metrics: disk, memory, load, database size and age of the newest backup. | always on | every 5 min | [Server health](Source-Server-health) |
