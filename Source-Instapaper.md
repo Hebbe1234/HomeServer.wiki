@@ -24,7 +24,8 @@ Records go to the generic `records` table, upserted by `(source, kind, external_
 
 ## How to read it
 - REST: `GET /reading-list`
-- MCP tools: `get_reading_list`
+- MCP tools: `get_reading_list`, `get_gap_reads`
+- Gap reads: `GET /gap-reads` offers one saved article (with a local text copy) for each free 10-25 minute gap in the next two weeks. The Day screen shows one line per gap of the viewed day: time range, title, reading time, a "read now" link to the offline copy, and two taps. "read" hides the article for good, "not this one" hides it for 30 days; both go to `POST /gap-reads/feedback` (`{"id": "<bookmark id>", "action": "read" | "skip"}`) and are stored in the `gap_read_feedback` table. Nothing is shown when no gap has a fitting article.
 
 ## Notes
 - Home, every folder and Archive are read in full each run; folders are discovered, so a new or renamed folder needs no code change.
