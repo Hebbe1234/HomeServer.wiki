@@ -9,6 +9,8 @@ One adapter per venue (see the table below). The research behind each choice is 
 
 ## Turning it on
 - `HOMESERVER_WHATS_ON_ENABLED` (default true)
+- `HOMESERVER_LIBRARY_EXCLUDE_CHILDREN` (default true): drop the library's children's events
+- `HOMESERVER_LIBRARY_BRANCHES` (default empty = all): comma list of branch names (case-insensitive part of the name), e.g. `Hovedbiblioteket,Hasseris`
 
 All settings are environment variables with the `HOMESERVER_` prefix (see `src/homeserver/core/config.py`).
 
@@ -35,8 +37,9 @@ In Grafana (Hub data dashboard) the view `grafana_whats_on_run_stat` feeds the p
 - Scraping policy: scrape unless the legal terms forbid it (robots.txt alone is not enough), at most once a day, with a polite User-Agent (`HomeServer-personal-hub`).
 - A run fails only when every adapter fails; one broken venue never blanks the others.
 
-**Adapters**: Skraaen (concerts, venue's own JSON feed), Nordisk Film (Kennedy and City Syd cinemas, HTML), Biffen (HTML), Aalborg Teater (one event per production run, no per-show times), Musikkens Hus (HTML), Jyske Opera (public JSON), Kunsten (calendar and exhibitions), Nordkraft (HTML calendar), Vendelbohus, Opdag Danmark, AKKC (public JSON), Gigantium (The Events Calendar REST feed, hall events only), Visit Aalborg (HTML cards only, never `/api/*`).
+**Adapters**: Skraaen (concerts, venue's own JSON feed), Nordisk Film (Kennedy and City Syd cinemas, HTML), Biffen (HTML), Aalborg Teater (one event per production run, no per-show times), Musikkens Hus (HTML), Jyske Opera (public JSON), Kunsten (calendar and exhibitions), Nordkraft (HTML calendar), Vendelbohus, Opdag Danmark, AKKC (public JSON), Gigantium (The Events Calendar REST feed, hall events only), Visit Aalborg (HTML cards only, never `/api/*`), Aalborg Bibliotekerne (library programme from `/arrangementer`, HTML; branch, audience and free flag are stored in the event extras).
 
+- Aalborg Bibliotekerne terms check (2026-12-09): the site publishes only a privacy policy and a cookie page, nothing that forbids automated access; robots.txt does not disallow `/arrangementer` and asks for a 10 s crawl delay. The adapter makes two requests a day (listing and its `?page=1` continuation), 10 s apart. `?page=1` repeats page 0 and adds the rest, so events are deduplicated.
 - Not used: KultuNaut (its terms forbid scraping; a data agreement would need the owner to ask).
 
 ## Side quests (built on this source)
