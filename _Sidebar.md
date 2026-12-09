@@ -29,6 +29,7 @@
 - [[Space weather|Source-Space-weather]]
 - [[Data diet|Source-Data-diet]]
 - [[Ship clock|Source-Ship-clock]]
+- [[Papercuts|Source-Papercuts]]
 - [[Nature radar|Source-Nature]]
 - [[Spoken brief|Source-Spoken-brief]]
 - [[UI engagement|Source-UI-engagement]]
