@@ -15,6 +15,7 @@
 - [[Jellyfin (film shelf)|Source-Jellyfin]]
 - [[Streaming radar|Source-Streaming]]
 - [[Fjord pulse|Source-Fjord]]
+- [[Personal inflation|Source-Inflation]]
 - [[The Edition|Source-Edition]]
 - [[Instapaper (reading list)|Source-Instapaper]]
 - [[YNAB (budget)|Source-YNAB]]
