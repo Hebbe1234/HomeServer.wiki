@@ -13,6 +13,7 @@
 - [[Letterboxd (films)|Source-Letterboxd]]
 - [[Arr calendar|Source-Arr]]
 - [[Ark (offline Wikipedia)|Source-Ark]]
+- [[Agent yield|Agent-yield]]
 - [[Jellyfin (film shelf)|Source-Jellyfin]]
 - [[Streaming radar|Source-Streaming]]
 - [[Fjord pulse|Source-Fjord]]
