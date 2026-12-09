@@ -27,6 +27,7 @@
 - [[Server health|Source-Server-health]]
 - [[Runway|Source-Runway]]
 - [[Space weather|Source-Space-weather]]
+- [[Data diet|Source-Data-diet]]
 - [[Nature radar|Source-Nature]]
 - [[Spoken brief|Source-Spoken-brief]]
 - [[UI engagement|Source-UI-engagement]]
