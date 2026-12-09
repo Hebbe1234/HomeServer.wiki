@@ -8,6 +8,7 @@
 - [[Todoist|Source-Todoist]]
 - [[Google Calendar|Source-Google-Calendar]]
 - [[Library (Aalborg Bibliotekerne)|Source-Library]]
+- [[Library events|Library-events]]
 - [[The StoryGraph (books)|Source-StoryGraph]]
 - [[Letterboxd (films)|Source-Letterboxd]]
 - [[Arr calendar|Source-Arr]]
