@@ -24,6 +24,11 @@ Records go to the generic `records` table, upserted by `(source, kind, external_
 
 The backup log has one line per backup: `2026-12-09T03:30:05Z dump_bytes=1234 seconds=17 archive_bytes=99`.
 
+## Growth forecast and Runway row
+`GET /data-diet` (and MCP `get_data_diet`) fit a straight line (least squares) through the daily total of all `db_size_sample` rows and project it 90 days ahead, for example "backup grows to 3.2 GB by March 2027, restore takes about 8 minutes". The result carries the projected size with a band of two residual standard deviations (`band_low`, `band_high`), the nightly dump size at the horizon, the restore estimate now and at the horizon, and the three heaviest high-frequency tables or sources (rows growing by more than one a day, ranked by bytes per day; `records` itself is broken down per source, shrinking tables are ignored). Fewer than three sample days answers `not enough data`.
+
+Restore time is the last dump's duration times 2 (a restore replays the dump and rebuilds the indexes), scaled by the projected dump growth. The Runway board has a `restore` row: days until the estimate passes 10 minutes, amber once it already is over. The row stays unknown until three samples and one logged dump exist. Hub data panel: "Data diet: total database size (bytes)" shows the line being fitted.
+
 ## Downsampling policy and owner approval
 Table `downsample_policy` holds one row per target (`records:<source>`): `keep_days`, `rollup` (`keep_forever` or `daily`), `approved` and `approved_at`. Defaults from migration 0039:
 - `records:checkin`, `records:garmin`, `records:gcal`: `keep_forever` (history is the point; never downsampled).
@@ -37,7 +42,7 @@ Approval step: the owner reads the dry-run, then sets `approved = true` (and `ap
 - Source status: `GET /sources`, MCP `source_status`
 - Grafana: panels "Data diet: heaviest tables (bytes)", "Data diet: records payload bytes per source" and "Data diet: nightly dump size and duration" on the Hub data dashboard
 - CLI: `homeserver data-diet dry-run` (see above)
-- MCP tools: none yet (forecast, Runway row and endpoint follow in the data-diet epic, #1050)
+- Forecast: `GET /data-diet`, MCP `get_data_diet`; Runway row `restore`
 
 ## Related
 [[Sources]] · [[Adding-a-source]] · [[Source-Runway]]
