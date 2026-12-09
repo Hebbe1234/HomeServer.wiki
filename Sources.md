@@ -15,6 +15,7 @@ Every source implements the `Source` protocol (`src/homeserver/sources/base.py`)
 | `arr` | Sonarr and Radarr calendar, download queue and health. | needs URL and API key per service | every 30 min | [Arr calendar](Source-Arr) |
 | `ark` | Offline Wikipedia and Wiktionary zim files on the hub (name, size, article count, zim date; no content). | needs `ARK_URL` | daily poll | [Ark (offline Wikipedia)](Source-Ark) |
 | `agent_runs` | When each scheduled agent ran, how it ended (no log text); joined with usage and GitHub events for agent yield. | needs the agent log directory | hourly | [Agent yield](Agent-yield) |
+| `guest_mode` | Days on which guest mode was on, per reason (manual or calendar); no event titles. | none | when seen active | [Guest mode](Guest-mode) |
 | `jellyfin` | Movies on your Jellyfin shelf and play state. | needs URL and API key | every 6 h | [Jellyfin (film shelf)](Source-Jellyfin) |
 | `streaming` | Which Letterboxd watchlist films are on a Danish streaming service you pay for (TMDB/JustWatch). | needs TMDB key + your services | once a day | [Streaming radar](Source-Streaming) |
 | `fjord` | DMI tide gauges: water level and water temperature around Aalborg and the Limfjord, with a storm-surge rule. | no key needed | every 10 min | [Fjord pulse](Source-Fjord) |

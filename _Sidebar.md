@@ -14,6 +14,7 @@
 - [[Arr calendar|Source-Arr]]
 - [[Ark (offline Wikipedia)|Source-Ark]]
 - [[Agent yield|Agent-yield]]
+- [[Guest mode|Guest-mode]]
 - [[Jellyfin (film shelf)|Source-Jellyfin]]
 - [[Streaming radar|Source-Streaming]]
 - [[Fjord pulse|Source-Fjord]]
