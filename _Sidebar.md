@@ -46,4 +46,5 @@
 - [[Exposure ledger|Exposure-ledger]]
 - [[Wish log|Wish-log]]
 - [[Taste ledger|Taste-ledger]]
+- [[Normals]]
 - [[Priorities mirror|Priorities-mirror]]
