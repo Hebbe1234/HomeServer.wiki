@@ -28,6 +28,7 @@
 - [[Runway|Source-Runway]]
 - [[Space weather|Source-Space-weather]]
 - [[Data diet|Source-Data-diet]]
+- [[Ship clock|Source-Ship-clock]]
 - [[Nature radar|Source-Nature]]
 - [[Spoken brief|Source-Spoken-brief]]
 - [[UI engagement|Source-UI-engagement]]

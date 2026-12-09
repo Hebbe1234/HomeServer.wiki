@@ -29,6 +29,7 @@ Every source implements the `Source` protocol (`src/homeserver/sources/base.py`)
 | `runway` | Hourly snapshot of days left until the certificate, disk, backup, Google token, Garmin session and StoryGraph cookie run out. | always on | every 60 min | [Runway](Source-Runway) |
 | `space_weather` | NOAA planetary Kp index with its 3-day forecast, per 3-hour slot. | always on | every 3 h | [Space weather (NOAA Kp index)](Source-Space-weather) |
 | `data_diet` | Weekly table sizes and rows, payload bytes per source and the size and duration of each nightly dump (counts only). | always on | weekly | [Data diet (table sizes and backup size)](Source-Data-diet) |
+| `ship_clock` | Daily count of issues the agents closed, the open queue and hours from issue to merge; projects when everything approved lands (counts only). | needs GitHub token | once a day | [Ship clock](Source-Ship-clock) |
 | `nature` | Birds logged near home per species and ISO week (GBIF), with a baseline from earlier years. | on by default | once a day | [Nature radar (GBIF birds)](Source-Nature) |
 | `spoken_brief` | Nightly spoken version of the daily brief (Piper), served as a private podcast feed. | on by default | daily 06:30 | [Spoken brief (podcast feed)](Source-Spoken-brief) |
 | `checkin` | Your own daily answers. | always on (manual input) | see page | [Daily check-in](Source-Check-in) |
