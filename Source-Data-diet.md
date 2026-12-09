@@ -2,7 +2,7 @@
 
 > Source `data_diet` · always on
 
-A weekly measurement of what the database weighs, plus the size and duration of every nightly dump. Measure only: nothing is deleted or rolled up.
+A weekly measurement of what the database weighs, plus the size and duration of every nightly dump. Measure only: nothing is deleted or rolled up (the policy and its dry-run exist, see below).
 
 ## Where the data comes from
 Postgres itself (`pg_total_relation_size`, `pg_stat_user_tables`, and `pg_column_size` over the shared `records` table), and the log `backup-sizes.log` that `deploy/backup.sh` appends to next to the dumps (the app reads it through the read-only `/backups` mount). A missing log (dev host, before the first backup) is not an error.
@@ -24,9 +24,19 @@ Records go to the generic `records` table, upserted by `(source, kind, external_
 
 The backup log has one line per backup: `2026-12-09T03:30:05Z dump_bytes=1234 seconds=17 archive_bytes=99`.
 
+## Downsampling policy and owner approval
+Table `downsample_policy` holds one row per target (`records:<source>`): `keep_days`, `rollup` (`keep_forever` or `daily`), `approved` and `approved_at`. Defaults from migration 0039:
+- `records:checkin`, `records:garmin`, `records:gcal`: `keep_forever` (history is the point; never downsampled).
+- `records:network`, `records:server`, `records:weather`, `records:electricity`, `records:fuel`, `records:commute`: 90 days at full resolution, older rows to daily rows, **not approved**.
+
+`homeserver data-diet dry-run` (for example `docker compose exec app homeserver data-diet dry-run`) prints, per target, total rows, rows older than the keep window, how many daily rows they would collapse into, the estimated bytes saved, and `needs approval` for unapproved targets. It never writes or deletes.
+
+Approval step: the owner reads the dry-run, then sets `approved = true` (and `approved_at`) on the targets they accept. No rollup is built yet; when it is, it will only touch approved targets and the dry-run will stay the preview.
+
 ## How to read it
 - Source status: `GET /sources`, MCP `source_status`
 - Grafana: panels "Data diet: heaviest tables (bytes)", "Data diet: records payload bytes per source" and "Data diet: nightly dump size and duration" on the Hub data dashboard
+- CLI: `homeserver data-diet dry-run` (see above)
 - MCP tools: none yet (forecast, Runway row and endpoint follow in the data-diet epic, #1050)
 
 ## Related
