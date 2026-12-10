@@ -27,6 +27,7 @@
 - [[GitHub (dev activity)|Source-GitHub]]
 - [[Commute (TomTom traffic)|Source-Commute]]
 - [[Slow drive|Slow-drive]]
+- [[Shipped log|Shipped-log]]
 - [[Retyped|Retyped]]
 - [[Claude Code usage|Source-Claude-usage]]
 - [[Home network (router)|Source-Network]]

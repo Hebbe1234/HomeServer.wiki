@@ -28,6 +28,7 @@ Every source implements the `Source` protocol (`src/homeserver/sources/base.py`)
 | `github` | Counts of issue/PR activity on the HomeServer repo, one record per run so counts build a history. | needs a token | every 30 min | [GitHub (dev activity)](Source-GitHub) |
 | `commute` | Drive time between home and work, with the delay compared to no traffic. | needs key + addresses | see page | [Commute (TomTom traffic)](Source-Commute) |
 | `commute` (derived) | Why a drive was slower than usual: event, weather, day kind or no known cause. | nightly job | nightly | [Slow drive](Slow-drive) |
+| `shipped` (derived) | A few plain sentences about what shipped this week, from merged PRs after skip rules. | no key needed | Sundays | [Shipped log](Shipped-log) |
 | `retyped` (derived) | Repeated instructions found in your own typed prompts (local, opt-in). | `HOMESERVER_RETYPED_ENABLED` | weekly | [Retyped](Retyped) |
 | `claude_usage` | Hourly token usage per model and project, read from Claude Code session transcripts. | needs a transcript directory | every 10 min | [Claude Code usage](Source-Claude-usage) |
 | `network` | Devices connected to the router, presence changes and a device-count history. | needs router login | every 5 min | [Home network (router)](Source-Network) |
