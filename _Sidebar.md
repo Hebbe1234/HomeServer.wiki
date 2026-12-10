@@ -15,6 +15,7 @@
 - [[Ark (offline Wikipedia)|Source-Ark]]
 - [[Agent yield|Agent-yield]]
 - [[Guest mode|Guest-mode]]
+- [[Pocket check|Pocket-check]]
 - [[Meter|Source-Meter]]
 - [[Jellyfin (film shelf)|Source-Jellyfin]]
 - [[Streaming radar|Source-Streaming]]
