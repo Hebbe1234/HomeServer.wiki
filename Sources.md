@@ -43,3 +43,4 @@ Every source implements the `Source` protocol (`src/homeserver/sources/base.py`)
 | `checkin` | Your own daily answers. | always on (manual input) | see page | [Daily check-in](Source-Check-in) |
 | `whats_on` | Events around Aalborg from many venues, merged and de-duplicated into one list. | on by default | see page | [What's on in Aalborg](Source-Whats-on) |
 | `ui_engagement` | Weekly ranking of how often each web card is seen and acted on (counts only). | always on | weekly | [UI engagement](Source-UI-engagement) |
+| `box_pet` | The server's health as a creature: four meters, one mood with its cause, a streak of happy days and accessories (computed, stores one row per day). | always on | daily 23:55 | [Box pet](Box-pet) |
