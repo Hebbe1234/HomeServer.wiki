@@ -84,7 +84,14 @@ response is a redirect to `/`. An empty or unusable share is silently ignored.
 share sheet cannot add headers; the `SameSite=Lax` cookie keeps other sites from posting to it.
 It needs the same `write:additive` access as `/capture` and can only add captures.
 
-Share target only works for the installed app, not for a plain browser tab.
+Share target only works for the installed app, not for a plain browser tab. It was only tested with Chrome's installed app; Edge on Android did not offer HomeServer in the share sheet, so use mail instead.
+
+## Mail: send things to the hub by email
+
+For phones where neither the Shortcut nor the share target works (for example Android with Edge,
+where the share target did not register). The hub polls a dedicated IMAP mailbox every 5 minutes
+and turns mail from your allowed addresses into captures. See [[Source-Mail-capture]] for setup,
+what is read, and the limits.
 
 ## Weekly review and the Hub data panel
 The weekly review has a "From your inbox" section (`inbox` and `inbox_total` in `GET /weekly-review`):

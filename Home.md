@@ -13,3 +13,4 @@ HomeServer is a personal data hub on the home server: it collects data from the 
 - [[Hubctl]]: the `hub` command line client
 - [[Tripwires]]: "let me know when ..." rules over source values
 - [[Drop-box]]: share links and notes to the hub from the phone
+- [[Source-Mail-capture]]: or send them by email to a dedicated mailbox
