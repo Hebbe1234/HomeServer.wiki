@@ -60,6 +60,7 @@
 - [[Exposure ledger|Exposure-ledger]]
 - [[Wish log|Wish-log]]
 - [[Taste ledger|Taste-ledger]]
+- [[Facts ledger|Facts-ledger]]
 - [[Normals]]
 - [[Sun patch|Sun-patch]]
 - [[Priorities mirror|Priorities-mirror]]
