@@ -35,6 +35,7 @@
 - [[Server health|Source-Server-health]]
 - [[Runway|Source-Runway]]
 - [[Box pet|Box-pet]]
+- [[Company ledger|Company-ledger]]
 - [[Space weather|Source-Space-weather]]
 - [[Data diet|Source-Data-diet]]
 - [[Ship clock|Source-Ship-clock]]
