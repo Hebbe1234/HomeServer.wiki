@@ -17,6 +17,7 @@
 - [[Guest mode|Guest-mode]]
 - [[Pocket check|Pocket-check]]
 - [[Meter|Source-Meter]]
+- [[Meal planner|Source-Meal-Planner]]
 - [[Jellyfin (film shelf)|Source-Jellyfin]]
 - [[Streaming radar|Source-Streaming]]
 - [[Fjord pulse|Source-Fjord]]

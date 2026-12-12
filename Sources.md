@@ -17,6 +17,7 @@ Every source implements the `Source` protocol (`src/homeserver/sources/base.py`)
 | `agent_runs` | When each scheduled agent ran, how it ended (no log text); joined with usage and GitHub events for agent yield. | needs the agent log directory | hourly | [Agent yield](Agent-yield) |
 | `guest_mode` | Days on which guest mode was on, per reason (manual or calendar); no event titles. | none | when seen active | [Guest mode](Guest-mode) |
 | `meter` | Daily smart-meter kWh and charges snapshot from Eloverblik; drives the monthly bill forecast. | token + metering point | every 1440 min | [Meter](Source-Meter) |
+| `meals` | Own recipes, a dinner plan per date and the week's merged grocery list, pushed to Todoist once per item. | none (Todoist token for the push) | on demand | [Meal planner](Source-Meal-Planner) |
 | `jellyfin` | Movies on your Jellyfin shelf and play state. | needs URL and API key | every 6 h | [Jellyfin (film shelf)](Source-Jellyfin) |
 | `streaming` | Which Letterboxd watchlist films are on a Danish streaming service you pay for (TMDB/JustWatch). | needs TMDB key + your services | once a day | [Streaming radar](Source-Streaming) |
 | `fjord` | DMI tide gauges: water level and water temperature around Aalborg and the Limfjord, with a storm-surge rule. | no key needed | every 10 min | [Fjord pulse](Source-Fjord) |
