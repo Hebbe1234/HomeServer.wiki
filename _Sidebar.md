@@ -36,6 +36,7 @@
 - [[Runway|Source-Runway]]
 - [[Box pet|Box-pet]]
 - [[Company ledger|Company-ledger]]
+- [[Dead series|Dead-series]]
 - [[Space weather|Source-Space-weather]]
 - [[Data diet|Source-Data-diet]]
 - [[Ship clock|Source-Ship-clock]]
