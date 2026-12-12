@@ -27,7 +27,8 @@ The record time is the date the film was added to the server.
 ## How to read it
 - REST / MCP: used by `GET /film-night` and `get_film_night` (see [[Source-Letterboxd]] for the watchlist side).
 - Web app: the "Film night" card on the Day screen and What's on page, Thursday to Saturday.
-- Grafana: Hub data dashboard, panels "Jellyfin: films on the shelf", "source health" and "recently played".
+- Grafana: Hub data dashboard, panels "Jellyfin: films on the shelf", "source health" and "recently played", plus "Media: titles by kind and last fetch" (counts of the `media` records, never titles).
+- Media page: `#/media` shows the stored movies and series like a streaming site (hero, "Recently added", genre rows) from `GET /media` (shelves plus a flat `items` list) and `GET /media/{id}/poster`. Search by title, type filter (All / Movies / Series) and genre chips combine client-side; tapping a poster opens a detail sheet (plot, runtime, rating, genres; Escape, Close or a tap outside closes it). Read-only, not a player.
 
 ## Related
 [[Sources]] · [[Source-Letterboxd]] · [[Source-Whats-on]]
