@@ -64,6 +64,7 @@
 - [[Wish log|Wish-log]]
 - [[Taste ledger|Taste-ledger]]
 - [[Facts ledger|Facts-ledger]]
+- [[Admin almanac|Admin-almanac]]
 - [[Normals]]
 - [[Sun patch|Sun-patch]]
 - [[Priorities mirror|Priorities-mirror]]
