@@ -11,7 +11,7 @@ Recurring calendar series that are dying quietly: most of the last few occurrenc
 
 ## Answers
 - **Keep:** the series is left alone and not suggested again for a quarter.
-- **Fortnightly** and **End:** a Todoist task is filed ("Fortnightly: ..." or "End series: ..."). The calendar itself is never written.
+- **Fortnightly** and **End:** a Todoist task is filed ("Make series fortnightly: ..." or "End series: ..."). The calendar itself is never written.
 - Answering the same way twice does nothing the second time.
 
 ## Grafana
