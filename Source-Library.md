@@ -26,6 +26,9 @@ Records go to the generic `records` table, upserted by `(source, kind, external_
 - REST: `GET /library`
 - MCP tools: none (use the REST endpoint)
 
+## Loan forecast
+Each loan in `GET /library` carries a `loan_forecast` (verdict `on_pace`, `behind` or `unknown`, forecast finish date, slack days, `renew_by`) built from your reading pace in StoryGraph. The Library page shows it as a chip on each loan, plus "Renew by <weekday>" when behind. The daily brief gets one line per loan that is behind and renewable with no known reservation; `unknown` and `on_pace` never produce a line. The Hub data dashboard has a "Library: loan forecast verdicts" table (counts per verdict, ignoring reading progress).
+
 ## Notes
 - Errors are re-raised with card number and PIN scrubbed, without the original traceback.
 - After a rejected login the client is not called again until the hub restarts (repeated bad logins could lock the account).
