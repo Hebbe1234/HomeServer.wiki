@@ -31,6 +31,7 @@
 - [[Commute (TomTom traffic)|Source-Commute]]
 - [[Slow drive|Slow-drive]]
 - [[Shipped log|Shipped-log]]
+- [[Unblock desk|Unblock-desk]]
 - [[Retyped|Retyped]]
 - [[Claude Code usage|Source-Claude-usage]]
 - [[Home network (router)|Source-Network]]

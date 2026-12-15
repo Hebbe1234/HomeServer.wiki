@@ -30,6 +30,7 @@ Every source implements the `Source` protocol (`src/homeserver/sources/base.py`)
 | `commute` | Drive time between home and work, with the delay compared to no traffic. | needs key + addresses | see page | [Commute (TomTom traffic)](Source-Commute) |
 | `commute` (derived) | Why a drive was slower than usual: event, weather, day kind or no known cause. | nightly job | nightly | [Slow drive](Slow-drive) |
 | `shipped` (derived) | A few plain sentences about what shipped this week, from merged PRs after skip rules. | no key needed | Sundays | [Shipped log](Shipped-log) |
+| `unblock` (derived) | The owner's `needs-human` issues ranked by what they unlock per minute; weekly counts only. | GitHub token (read) | Sundays | [Unblock desk](Unblock-desk) |
 | `retyped` (derived) | Repeated instructions found in your own typed prompts (local, opt-in). | `HOMESERVER_RETYPED_ENABLED` | weekly | [Retyped](Retyped) |
 | `mail_capture` | Mail from allowed senders to a dedicated IMAP mailbox becomes captures (links archived, text as notes). | needs a mailbox + app password + sender list | every 5 min | [Mail capture](Source-Mail-capture) |
 | `claude_usage` | Hourly token usage per model and project, read from Claude Code session transcripts. | needs a transcript directory | every 10 min | [Claude Code usage](Source-Claude-usage) |
