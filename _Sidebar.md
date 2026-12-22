@@ -21,6 +21,7 @@
 - [[Jellyfin (film shelf)|Source-Jellyfin]]
 - [[Streaming radar|Source-Streaming]]
 - [[Contrarian pick|Contrarian-pick]]
+- [[Backlog map|Backlog-map]]
 - [[Fjord pulse|Source-Fjord]]
 - [[Personal inflation|Source-Inflation]]
 - [[The Edition|Source-Edition]]
