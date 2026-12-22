@@ -49,4 +49,5 @@ Every source implements the `Source` protocol (`src/homeserver/sources/base.py`)
 | `box_pet` | The server's health as a creature: four meters, one mood with its cause, a streak of happy days and accessories (computed, stores one row per day). | always on | daily 23:55 | [Box pet](Box-pet) |
 | `company` | Evenings with company and shared meals per week, computed from network presence and the calendar (counts only, guest devices hashed). | network source | daily 23:50 | [Company ledger](Company-ledger) |
 | `dead_series` | Recurring calendar series that are dying quietly, with keep / fortnightly / end answers (computed; stores the answers). | Google Calendar source | weekly | [Dead series](Dead-series) |
+| `lumps` | Six-month look-ahead of big yearly expenses (insurance, car tax) from the YNAB history (computed; stores month, expected, low and high). | YNAB source, 14+ months of history | daily 05:25 | [Lumpy months](Lumpy-months) |
 | `almanac` | Recurring Danish administrative dates with a yearly verification task in Todoist (computed; one status row per entry). | Todoist token for tasks | daily 05:45 | [Admin almanac](Admin-almanac) |

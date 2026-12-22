@@ -37,6 +37,7 @@ Records go to the generic `records` table, upserted by `(source, kind, external_
 - Accounts, scheduled transactions and transactions sync as deltas (server knowledge); deleted rows stay as `deleted: true` records.
 
 - Event price tags: for an event whose title matches earlier events (3 or more with discretionary spend on the event day or the day after) the hub shows "Usually ~340 kr (3 earlier, 210-480)" in the event details and the event dossier (REST `GET /events/{id}/dossier`, MCP `get_event_dossier`), and a "Plans ~1 100 kr, Eating out has 600 left" line (`plans_line`) in the weekly review and `GET /week-margin`.
+- Lumpy months: a six-month look-ahead of big yearly expenses on `GET /budget/lumps`, the weekly review (`lumps_line`) and the web Budget page; see [[Lumpy months|Lumpy-months]].
 - Grafana: the Hub data panels "YNAB: transactions per day" and "YNAB: transactions last sync" read `grafana_records`, where `transaction` rows keep only id, date and deleted flag (no amount or category).
 
 ## Related
