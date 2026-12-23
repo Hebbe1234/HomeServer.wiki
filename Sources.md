@@ -51,3 +51,4 @@ Every source implements the `Source` protocol (`src/homeserver/sources/base.py`)
 | `dead_series` | Recurring calendar series that are dying quietly, with keep / fortnightly / end answers (computed; stores the answers). | Google Calendar source | weekly | [Dead series](Dead-series) |
 | `lumps` | Six-month look-ahead of big yearly expenses (insurance, car tax) from the YNAB history (computed; stores month, expected, low and high). | YNAB source, 14+ months of history | daily 05:25 | [Lumpy months](Lumpy-months) |
 | `almanac` | Recurring Danish administrative dates with a yearly verification task in Todoist (computed; one status row per entry). | Todoist token for tasks | daily 05:45 | [Admin almanac](Admin-almanac) |
+| `dark_launches` | Optional features that are built but not running because settings are missing (computed at start-up; setting names only, never values). | none | at start-up | [Dark launches](Source-Dark-launches) |
