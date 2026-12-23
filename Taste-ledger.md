@@ -27,3 +27,6 @@ Open the Admin page. The section "What I have learned about your taste" shows pe
 Panels **Taste ledger: idea outcomes per week** and **Taste ledger: approval rate per theme** read the view `grafana_taste_decision`: outcome, themes, created and decided dates only. It has no title, quote or issue number, and struck rows are left out.
 
 See also [[Grafana and observability|Grafana-and-observability]].
+
+## Used column
+Approved idea rows carry `used: keep|unused|too_early|-` from the [[Idea autopsy|Source-Idea-autopsy]] verdicts (in `GET /taste` as `used`, in `GET /taste.md` as `[used: ...]`).

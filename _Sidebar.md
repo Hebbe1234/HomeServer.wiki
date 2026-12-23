@@ -26,6 +26,7 @@
 - [[Backlog map|Backlog-map]]
 - [[Fjord pulse|Source-Fjord]]
 - [[Dark launches|Source-Dark-launches]]
+- [[Idea autopsy|Source-Idea-autopsy]]
 - [[Squeeze gauge|Source-Squeeze]]
 - [[Personal inflation|Source-Inflation]]
 - [[The Edition|Source-Edition]]
