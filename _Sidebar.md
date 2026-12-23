@@ -36,6 +36,7 @@
 - [[GitHub (dev activity)|Source-GitHub]]
 - [[Commute (TomTom traffic)|Source-Commute]]
 - [[Slow drive|Slow-drive]]
+- [[Detour price|Detour-price]]
 - [[Shipped log|Shipped-log]]
 - [[Unblock desk|Unblock-desk]]
 - [[Retyped|Retyped]]
