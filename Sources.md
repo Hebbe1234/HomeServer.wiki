@@ -52,3 +52,4 @@ Every source implements the `Source` protocol (`src/homeserver/sources/base.py`)
 | `lumps` | Six-month look-ahead of big yearly expenses (insurance, car tax) from the YNAB history (computed; stores month, expected, low and high). | YNAB source, 14+ months of history | daily 05:25 | [Lumpy months](Lumpy-months) |
 | `almanac` | Recurring Danish administrative dates with a yearly verification task in Todoist (computed; one status row per entry). | Todoist token for tasks | daily 05:45 | [Admin almanac](Admin-almanac) |
 | `dark_launches` | Optional features that are built but not running because settings are missing (computed at start-up; setting names only, never values). | none | at start-up | [Dark launches](Source-Dark-launches) |
+| `squeeze` | How full the box is: memory pressure (PSI), swap, agent processes and the Docker build cache against its cap (hourly; numbers and container names only). | none | hourly, ledger daily | [Squeeze gauge](Source-Squeeze) |
