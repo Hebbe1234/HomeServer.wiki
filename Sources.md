@@ -14,7 +14,7 @@ Every source implements the `Source` protocol (`src/homeserver/sources/base.py`)
 | `letterboxd` | Films you have logged and rated. | needs a username | every 6 h | [Letterboxd (films)](Source-Letterboxd) |
 | `arr` | Sonarr and Radarr calendar, download queue and health. | needs URL and API key per service | every 30 min | [Arr calendar](Source-Arr) |
 | `ark` | Offline Wikipedia and Wiktionary zim files on the hub (name, size, article count, zim date; no content). | needs `ARK_URL` | daily poll | [Ark (offline Wikipedia)](Source-Ark) |
-| `agent_runs` | When each scheduled agent ran, how it ended (no log text); joined with usage and GitHub events for agent yield. | needs the agent log directory | hourly | [Agent yield](Agent-yield) |
+| `agent_runs` | When each scheduled agent ran, how it ended (no log text); joined with usage and GitHub events for agent yield. | needs the agent log directory | hourly | [Agent yield](Agent-yield), [traffic light](Agent-traffic-light) |
 | `guest_mode` | Days on which guest mode was on, per reason (manual or calendar); no event titles. | none | when seen active | [Guest mode](Guest-mode) |
 | `meter` | Daily smart-meter kWh and charges snapshot from Eloverblik; drives the monthly bill forecast. | token + metering point | every 1440 min | [Meter](Source-Meter) |
 | `meals` | Own recipes, a dinner plan per date and the week's merged grocery list, pushed to Todoist once per item. | none (Todoist token for the push) | on demand | [Meal planner](Source-Meal-Planner) |
