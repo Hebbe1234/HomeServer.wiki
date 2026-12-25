@@ -23,11 +23,13 @@ Records go to the generic `records` table, upserted by `(source, kind, external_
 | `book` | book | `title`, `authors`, `read_status`, `rating`, `last_date_read` |
 
 ## How to read it
+- Web: the Books page (`#/s/storygraph`, a "Books" badge on the Day screen): currently reading and the last 365 days of finished books, with the average rating.
 - REST: `GET /books`
 - MCP tools: none (use the REST endpoint)
 
 ## Notes
 - The cookie is scrubbed from errors and logs.
+- A book listed under several edition ids is stored once (title + authors + list), since #1685.
 - Fetches your own pages once per interval; see the scraping policy in [[Adding-a-source]].
 
 ## Related
