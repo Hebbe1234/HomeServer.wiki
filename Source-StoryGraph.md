@@ -32,6 +32,9 @@ Records go to the generic `records` table, upserted by `(source, kind, external_
 - A book listed under several edition ids is stored once (title + authors + list), since #1685.
 - Fetches your own pages once per interval; see the scraping policy in [[Adding-a-source]].
 
+## Library shelf nudge
+The hub never writes to StoryGraph. A library loan borrowed in the last 14 days that matches no book on any of your StoryGraph shelves gets a "Not on StoryGraph yet" tag on the Library page, and one line on the first page ("2 borrowed books aren't on StoryGraph yet: ..."; private, hidden in guest mode). Titles match ignoring case and punctuation, and a ":" subtitle; "Dune" does not match "Dune Messiah". It clears itself after the next sync (every 6 hours) once you add the book in the app. With no StoryGraph data nothing is flagged.
+
 ## Related
 [[Sources]] · [[Adding-a-source]]
 
